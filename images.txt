@@ -1,0 +1,7 @@
+# Extra images for the Roman screensaver. One image per line:
+#   Title | link to the ~2000 px JPG | caption (optional)
+# Use the small download (about 2000 pixels on the long side, a few MB), never the TIF or 100% versions.
+# Lines starting with # are ignored. Save this file next to index.html; the app reads it every time it opens.
+#
+# Example (remove the # to use):
+# Beta Carinae | https://assets.science.nasa.gov/content/dam/science/missions/rst/releases/2026/12/STScI-XXXX.jpg/jcr:content/renditions/2000x1300.jpg | Caption text here.
